@@ -2,7 +2,7 @@
   "id": "./",
   "name": "황반장 마켓",
   "short_name": "황반장",
-  "description": "국내·미국 시세와 시가총액 히트맵",
+  "description": "국내 시장 랭킹, 수급 상위, 시황뉴스",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

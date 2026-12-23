@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>황반장 마켓</title>
-<meta name="description" content="KOSPI, KOSDAQ, 미국 지수와 시가총액 히트맵, 경제 캘린더, 관심종목.">
+<meta name="description" content="국내 시총·등락·거래대금 순위, 사모·연기금·외국인 수급, 국내외 시황뉴스.">
 <meta name="theme-color" content="#080b10" id="theme-color">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png" sizes="192x192">
@@ -14,7 +14,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="황반장">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/app.css?v=2">
+<link rel="stylesheet" href="css/app.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
@@ -32,10 +32,11 @@
     </a>
     <nav class="nav" id="nav" aria-label="주요">
       <button type="button" data-go="home">홈</button>
-      <button type="button" data-go="map">시총맵</button>
+      <button type="button" data-go="rank">랭킹</button>
+      <button type="button" data-go="flow">수급</button>
+      <button type="button" data-go="news">시황뉴스</button>
       <button type="button" data-go="chart">차트</button>
       <button type="button" data-go="cal">캘린더</button>
-      <button type="button" data-go="news">뉴스</button>
       <button type="button" data-go="wl">관심</button>
       <button type="button" data-go="calc">계산</button>
     </nav>
@@ -58,31 +59,21 @@
   </div>
   <div class="quotes" id="quotes" aria-live="polite"></div>
 
-  <div class="card heat heat-home" data-heat data-view="map" style="margin-top:14px">
-    <div class="card-head">
-      <h2>시가총액 맵</h2>
-      <span class="mut" data-meta></span>
-    </div>
-    <div class="heat-bar" data-toolbar></div>
-    <div class="heat-stage">
-      <div class="zoombar" data-zoom hidden>
-        <button type="button" data-zoom-out>전체</button>
-        <span data-zoom-name></span>
-      </div>
-      <div class="treemap"></div>
-      <div class="heat-status">시세를 불러오는 중…</div>
-    </div>
-    <div class="legend" data-legend></div>
-    <div class="heat-detail" data-detail>타일을 누르면 시세가 표시됩니다.</div>
-    <p class="fine" data-note></p>
+  <div class="quick" id="quick">
+    <button type="button" data-go="rank" data-rank="cap">시가총액 순위</button>
+    <button type="button" data-go="rank" data-rank="up">상승률 상위</button>
+    <button type="button" data-go="rank" data-rank="value">거래대금 상위</button>
+    <button type="button" data-go="flow" data-flow="private">사모 수급</button>
+    <button type="button" data-go="flow" data-flow="pension">연기금 수급</button>
+    <button type="button" data-go="news">시황뉴스</button>
   </div>
 
   <div class="card" style="margin-top:14px">
     <div class="card-head">
-      <h2>시가총액 순위</h2>
-      <button type="button" class="textbtn" id="open-rank">전체 순위</button>
+      <h2>시가총액 상위</h2>
+      <button type="button" class="textbtn" data-go="rank" data-rank="cap">전체 보기</button>
     </div>
-    <div class="table-wrap" id="home-rank"></div>
+    <div id="home-rank" class="rank-list"></div>
   </div>
 
   <div class="grid-2" style="margin-top:14px">
@@ -107,42 +98,68 @@
   </div>
 </section>
 
-<section class="page" id="p-map">
+<section class="page" id="p-rank">
   <div class="section-head">
     <div>
-      <h1>전체 시총 순위 맵</h1>
-      <p class="mut">타일 크기는 시가총액, 색은 하루 등락입니다.</p>
+      <h1>시장 랭킹</h1>
+      <p class="mut" id="rank-asof">국내 보통주 · 지연될 수 있음</p>
     </div>
   </div>
-  <div class="card heat heat-page" data-heat data-view="map">
-    <div class="heat-bar">
-      <div data-toolbar></div>
-      <div class="seg" data-views>
-        <button type="button" data-view="map">맵</button>
-        <button type="button" data-view="rank">순위</button>
-        <button type="button" data-view="tv">트레이딩뷰</button>
-      </div>
+  <div class="seg wrap" id="rank-market" role="tablist" aria-label="시장">
+    <button type="button" data-rmarket="all" class="on">전체</button>
+    <button type="button" data-rmarket="kospi">KOSPI</button>
+    <button type="button" data-rmarket="kosdaq">KOSDAQ</button>
+  </div>
+  <div class="seg wrap" id="rank-view" role="tablist" aria-label="랭킹 종류">
+    <button type="button" data-rview="cap" class="on">시총순위</button>
+    <button type="button" data-rview="up">상승률</button>
+    <button type="button" data-rview="down">하락률</button>
+    <button type="button" data-rview="value">거래대금</button>
+  </div>
+  <div class="search">
+    <input id="rank-q" type="text" placeholder="종목명 또는 코드" aria-label="종목 검색" autocomplete="off">
+  </div>
+  <div class="card">
+    <div id="rank-status" class="status-line">순위를 불러오는 중…</div>
+    <div id="rank-list" class="rank-list"></div>
+    <button type="button" class="textbtn morebtn" id="rank-more" hidden>더 보기</button>
+  </div>
+</section>
+
+<section class="page" id="p-flow">
+  <div class="section-head">
+    <div>
+      <h1>수급 상위</h1>
+      <p class="mut">거래대금 대비 순매수 비율이 높은 순</p>
     </div>
-    <p class="mut" data-meta style="margin:8px 0 0"></p>
-    <div class="heat-stage">
-      <div class="zoombar" data-zoom hidden>
-        <button type="button" data-zoom-out>전체</button>
-        <span data-zoom-name></span>
-      </div>
-      <div class="treemap"></div>
-      <div class="heat-status">시세를 불러오는 중…</div>
+  </div>
+  <div class="seg wrap" id="flow-view" role="tablist" aria-label="수급 주체">
+    <button type="button" data-flow="private" class="on">사모펀드</button>
+    <button type="button" data-flow="pension">연기금</button>
+    <button type="button" data-flow="foreign">외국인</button>
+  </div>
+  <div class="card">
+    <div class="flow-meta" id="flow-meta"></div>
+    <div id="flow-status" class="status-line">수급을 불러오는 중…</div>
+    <div id="flow-list" class="rank-list"></div>
+    <p class="fine" id="flow-note"></p>
+  </div>
+</section>
+
+<section class="page" id="p-news">
+  <div class="section-head">
+    <div>
+      <h1>시황뉴스</h1>
+      <p class="mut" id="news-asof">국내·해외 증시 소식</p>
     </div>
-    <div class="legend" data-legend></div>
-    <div class="heat-detail" data-detail>타일을 누르면 시세가 표시됩니다.</div>
-    <div class="rank-wrap">
-      <div class="search">
-        <input id="rank-q" type="text" placeholder="종목명 또는 코드" aria-label="종목 검색" autocomplete="off">
-      </div>
-      <div class="table-wrap" id="map-rank"></div>
-      <button type="button" class="textbtn" id="rank-more" style="margin-top:8px">더 보기</button>
-    </div>
-    <div class="tv-box widget-box" id="tv-heat"></div>
-    <p class="fine" data-note></p>
+  </div>
+  <div class="seg wrap" id="news-view" role="tablist" aria-label="뉴스 범위">
+    <button type="button" data-news="domestic" class="on">국내</button>
+    <button type="button" data-news="overseas">해외</button>
+  </div>
+  <div class="card">
+    <div id="news-status" class="status-line">뉴스를 불러오는 중…</div>
+    <div id="news-list" class="news-list"></div>
   </div>
 </section>
 
@@ -164,19 +181,6 @@
     <div class="card">
       <div class="card-head"><h2>기술적 요약 · 엔비디아</h2><span class="mut">참고 지표</span></div>
       <div id="w-ta" class="widget-box"></div>
-    </div>
-  </div>
-</section>
-
-<section class="page" id="p-news">
-  <div class="grid-2">
-    <div class="card">
-      <div class="card-head"><h1>시장 뉴스</h1><span class="mut">TradingView</span></div>
-      <div id="w-news" class="widget-box"></div>
-    </div>
-    <div class="card">
-      <div class="card-head"><h2>엔비디아 뉴스</h2><span class="mut">TradingView</span></div>
-      <div id="w-news2" class="widget-box"></div>
     </div>
   </div>
 </section>
@@ -233,16 +237,17 @@
   <p class="fine">계산 결과이며 실제 체결·세금과 다를 수 있습니다.</p>
 </section>
 </main>
-<footer class="footer"><b>황반장</b><span>투자 권유가 아닙니다. 데이터는 지연될 수 있습니다.</span></footer>
+<footer class="footer"><b>황반장 마켓</b><span>투자 권유가 아닙니다. 데이터는 지연될 수 있습니다.</span></footer>
 <nav class="tabbar" aria-label="모바일">
   <button type="button" data-go="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg>홈</button>
-  <button type="button" data-go="map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="5" rx="1"/><rect x="13" y="10" width="8" height="11" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/></svg>시총맵</button>
-  <button type="button" data-go="chart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16l5-5 3 3 7-8"/><path d="M4 20h16"/></svg>차트</button>
+  <button type="button" data-go="rank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19V9M12 19V5M19 19v-7"/></svg>랭킹</button>
+  <button type="button" data-go="flow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16c3-6 5-6 8 0s5 6 8 0"/><path d="M4 8h16"/></svg>수급</button>
   <button type="button" data-go="news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5h11a3 3 0 0 1 3 3v11H8a3 3 0 0 1-3-3z"/><path d="M8 9h8M8 13h8"/></svg>뉴스</button>
   <button type="button" data-go="more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14M5 12h14M5 17h14"/></svg>메뉴</button>
 </nav>
 <div class="sheet" id="sheet" hidden>
   <div>
+    <button type="button" data-go="chart">차트</button>
     <button type="button" data-go="cal">경제 캘린더</button>
     <button type="button" data-go="wl">관심종목</button>
     <button type="button" data-go="calc">계산기</button>
@@ -250,6 +255,6 @@
   </div>
 </div>
 <noscript class="noscript">자바스크립트를 켜야 시세를 볼 수 있습니다.</noscript>
-<script src="js/app.js?v=2"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>
