@@ -1,10 +1,12 @@
-const CACHE = 'hbj-v2';
+const CACHE = 'hbj-v3';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './css/app.css?v=2',
-  './js/app.js?v=2',
+  './css/app.css?v=3',
+  './js/app.js?v=3',
+  './data/supply.json',
+  './data/news.json',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-192.png',
