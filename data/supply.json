@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:33:00+09:00",
-  "quoteCount": 2642,
+  "updatedAt": "2026-12-25T12:30:46+09:00",
+  "quoteCount": 2641,
   "quoteError": "",
   "minTradeValue": 2000000000,
   "sort": "netAmount / tradeValue",
@@ -10,7 +10,7 @@
       "mode": "previous",
       "estimated": false,
       "date": "2026-12-24",
-      "asOf": "2026-12-25T02:32:58+09:00",
+      "asOf": "2026-12-25T12:30:45+09:00",
       "source": "KRX 투자자별 순매수상위 · 거래대금 대비 비율",
       "note": "사모·연기금 종목별 확정치는 장 마감 뒤 제공됩니다. 정렬은 순매수금액÷거래대금입니다.",
       "rows": [
@@ -22,8 +22,8 @@
           "change": 1.2738853503184715,
           "netAmount": 4364045550,
           "netVolume": 46047.0,
-          "tradeValue": 19980957600,
-          "ratio": 21.84,
+          "tradeValue": 20111846400,
+          "ratio": 21.7,
           "amountEstimated": false
         },
         {
@@ -46,8 +46,8 @@
           "change": 0.8090614886731391,
           "netAmount": 877288800,
           "netVolume": 13863.0,
-          "tradeValue": 4270851900,
-          "ratio": 20.54,
+          "tradeValue": 4307920400,
+          "ratio": 20.36,
           "amountEstimated": false
         },
         {
@@ -58,8 +58,8 @@
           "change": 2.4822695035460995,
           "netAmount": 1563136650,
           "netVolume": 26766.0,
-          "tradeValue": 7907502400,
-          "ratio": 19.77,
+          "tradeValue": 7940968600,
+          "ratio": 19.68,
           "amountEstimated": false
         },
         {
@@ -70,8 +70,8 @@
           "change": 1.3776337115072934,
           "netAmount": 1775730120,
           "netVolume": 142413.0,
-          "tradeValue": 9367850790,
-          "ratio": 18.96,
+          "tradeValue": 9593468640,
+          "ratio": 18.51,
           "amountEstimated": false
         },
         {
@@ -82,8 +82,8 @@
           "change": 0.9906439185470555,
           "netAmount": 2889202700,
           "netVolume": 15689.0,
-          "tradeValue": 16681434500,
-          "ratio": 17.32,
+          "tradeValue": 16793736500,
+          "ratio": 17.2,
           "amountEstimated": false
         },
         {
@@ -94,8 +94,8 @@
           "change": -2.1601016518424396,
           "netAmount": 630951605,
           "netVolume": 80672.0,
-          "tradeValue": 3899087500,
-          "ratio": 16.18,
+          "tradeValue": 3904777800,
+          "ratio": 16.16,
           "amountEstimated": false
         },
         {
@@ -106,8 +106,8 @@
           "change": -0.8680555555555556,
           "netAmount": 2147285250,
           "netVolume": 7469.0,
-          "tradeValue": 13909845500,
-          "ratio": 15.44,
+          "tradeValue": 13984932000,
+          "ratio": 15.35,
           "amountEstimated": false
         },
         {
@@ -118,8 +118,8 @@
           "change": -1.2,
           "netAmount": 1634887350,
           "netVolume": 16464.0,
-          "tradeValue": 11096722000,
-          "ratio": 14.73,
+          "tradeValue": 11252332000,
+          "ratio": 14.53,
           "amountEstimated": false
         },
         {
@@ -130,8 +130,8 @@
           "change": 0.7849293563579277,
           "netAmount": 9877108500,
           "netVolume": 30613.0,
-          "tradeValue": 70035780000,
-          "ratio": 14.1,
+          "tradeValue": 70207515000,
+          "ratio": 14.07,
           "amountEstimated": false
         },
         {
@@ -142,7 +142,7 @@
           "change": -0.06557377049180328,
           "netAmount": 406168200,
           "netVolume": 2637.0,
-          "tradeValue": 2977743600,
+          "tradeValue": 2978505600,
           "ratio": 13.64,
           "amountEstimated": false
         },
@@ -154,20 +154,8 @@
           "change": -0.5199306759098787,
           "netAmount": 1852061750,
           "netVolume": 31761.0,
-          "tradeValue": 14027641600,
-          "ratio": 13.2,
-          "amountEstimated": false
-        },
-        {
-          "code": "053800",
-          "name": "안랩",
-          "market": "KOSDAQ",
-          "price": 358000.0,
-          "change": 0.8450704225352111,
-          "netAmount": 22885085500,
-          "netVolume": 63608.0,
-          "tradeValue": 174100054000,
-          "ratio": 13.14,
+          "tradeValue": 14066444000,
+          "ratio": 13.17,
           "amountEstimated": false
         },
         {
@@ -178,8 +166,20 @@
           "change": 1.4558689717925388,
           "netAmount": 12376377400,
           "netVolume": 109497.0,
-          "tradeValue": 94259535500,
-          "ratio": 13.13,
+          "tradeValue": 94433029500,
+          "ratio": 13.11,
+          "amountEstimated": false
+        },
+        {
+          "code": "053800",
+          "name": "안랩",
+          "market": "KOSDAQ",
+          "price": 358000.0,
+          "change": 0.8450704225352111,
+          "netAmount": 22885085500,
+          "netVolume": 63608.0,
+          "tradeValue": 176946512000,
+          "ratio": 12.93,
           "amountEstimated": false
         },
         {
@@ -190,8 +190,8 @@
           "change": 0.08496176720475786,
           "netAmount": 246994345500,
           "netVolume": 208995.0,
-          "tradeValue": 2115602006000,
-          "ratio": 11.67,
+          "tradeValue": 2143299142000,
+          "ratio": 11.52,
           "amountEstimated": false
         },
         {
@@ -202,8 +202,8 @@
           "change": -0.8154943934760449,
           "netAmount": 698076550,
           "netVolume": 7136.0,
-          "tradeValue": 6068503700,
-          "ratio": 11.5,
+          "tradeValue": 6083293300,
+          "ratio": 11.48,
           "amountEstimated": false
         },
         {
@@ -214,8 +214,8 @@
           "change": -4.745166959578207,
           "netAmount": 6140215000,
           "netVolume": 5580.0,
-          "tradeValue": 55867192000,
-          "ratio": 10.99,
+          "tradeValue": 56216240000,
+          "ratio": 10.92,
           "amountEstimated": false
         },
         {
@@ -226,8 +226,8 @@
           "change": -2.0607375271149677,
           "netAmount": 794031025,
           "netVolume": 17296.0,
-          "tradeValue": 7313216400,
-          "ratio": 10.86,
+          "tradeValue": 7323194550,
+          "ratio": 10.84,
           "amountEstimated": false
         },
         {
@@ -238,8 +238,8 @@
           "change": 0.9472259810554804,
           "netAmount": 2167312750,
           "netVolume": 14352.0,
-          "tradeValue": 20668377600,
-          "ratio": 10.49,
+          "tradeValue": 20695830400,
+          "ratio": 10.47,
           "amountEstimated": false
         },
         {
@@ -250,8 +250,8 @@
           "change": 3.1921824104234524,
           "netAmount": 2144696650,
           "netVolume": 13535.0,
-          "tradeValue": 20629065600,
-          "ratio": 10.4,
+          "tradeValue": 20692108800,
+          "ratio": 10.36,
           "amountEstimated": false
         },
         {
@@ -262,8 +262,8 @@
           "change": 3.3333333333333335,
           "netAmount": 3110613825,
           "netVolume": 116962.0,
-          "tradeValue": 30119789100,
-          "ratio": 10.33,
+          "tradeValue": 30327875050,
+          "ratio": 10.26,
           "amountEstimated": false
         },
         {
@@ -274,8 +274,8 @@
           "change": 6.0,
           "netAmount": 528114275,
           "netVolume": 91950.0,
-          "tradeValue": 5189516200,
-          "ratio": 10.18,
+          "tradeValue": 5218526280,
+          "ratio": 10.12,
           "amountEstimated": false
         },
         {
@@ -286,8 +286,8 @@
           "change": -0.5067567567567568,
           "netAmount": 285324160,
           "netVolume": 24333.0,
-          "tradeValue": 2821027280,
-          "ratio": 10.11,
+          "tradeValue": 2846943280,
+          "ratio": 10.02,
           "amountEstimated": false
         },
         {
@@ -298,8 +298,8 @@
           "change": -1.179245283018868,
           "netAmount": 207541100,
           "netVolume": 9306.0,
-          "tradeValue": 2146683650,
-          "ratio": 9.67,
+          "tradeValue": 2154141850,
+          "ratio": 9.63,
           "amountEstimated": false
         },
         {
@@ -310,8 +310,8 @@
           "change": 3.153153153153153,
           "netAmount": 1666333800,
           "netVolume": 70608.0,
-          "tradeValue": 17481424900,
-          "ratio": 9.53,
+          "tradeValue": 17619855400,
+          "ratio": 9.46,
           "amountEstimated": false
         },
         {
@@ -322,8 +322,8 @@
           "change": -0.2288329519450801,
           "netAmount": 513213950,
           "netVolume": 23395.0,
-          "tradeValue": 5512500600,
-          "ratio": 9.31,
+          "tradeValue": 5535565000,
+          "ratio": 9.27,
           "amountEstimated": false
         },
         {
@@ -334,20 +334,8 @@
           "change": -0.17152658662092624,
           "netAmount": 199846800,
           "netVolume": 6863.0,
-          "tradeValue": 2159627400,
-          "ratio": 9.25,
-          "amountEstimated": false
-        },
-        {
-          "code": "005930",
-          "name": "삼성전자",
-          "market": "KOSPI",
-          "price": 183700.0,
-          "change": 1.6039823008849559,
-          "netAmount": 182711360850,
-          "netVolume": 994239.0,
-          "tradeValue": 2124186292800,
-          "ratio": 8.6,
+          "tradeValue": 2188145400,
+          "ratio": 9.13,
           "amountEstimated": false
         },
         {
@@ -358,20 +346,8 @@
           "change": 0.5606166783461808,
           "netAmount": 3318451050,
           "netVolume": 23019.0,
-          "tradeValue": 38973452000,
-          "ratio": 8.51,
-          "amountEstimated": false
-        },
-        {
-          "code": "298040",
-          "name": "효성중공업",
-          "market": "KOSPI",
-          "price": 2196000.0,
-          "change": -0.6334841628959276,
-          "netAmount": 3114976500,
-          "netVolume": 1412.0,
-          "tradeValue": 37964448000,
-          "ratio": 8.2,
+          "tradeValue": 39040036000,
+          "ratio": 8.5,
           "amountEstimated": false
         },
         {
@@ -387,6 +363,30 @@
           "amountEstimated": false
         },
         {
+          "code": "005930",
+          "name": "삼성전자",
+          "market": "KOSPI",
+          "price": 183700.0,
+          "change": 1.6039823008849559,
+          "netAmount": 182711360850,
+          "netVolume": 994239.0,
+          "tradeValue": 2245299519100,
+          "ratio": 8.14,
+          "amountEstimated": false
+        },
+        {
+          "code": "298040",
+          "name": "효성중공업",
+          "market": "KOSPI",
+          "price": 2196000.0,
+          "change": -0.6334841628959276,
+          "netAmount": 3114976500,
+          "netVolume": 1412.0,
+          "tradeValue": 38667168000,
+          "ratio": 8.06,
+          "amountEstimated": false
+        },
+        {
           "code": "129920",
           "name": "대성하이텍",
           "market": "KOSDAQ",
@@ -394,8 +394,8 @@
           "change": -3.930817610062893,
           "netAmount": 999010835,
           "netVolume": 79900.0,
-          "tradeValue": 12510200560,
-          "ratio": 7.99,
+          "tradeValue": 12536559100,
+          "ratio": 7.97,
           "amountEstimated": false
         },
         {
@@ -418,8 +418,8 @@
           "change": -0.8567931456548347,
           "netAmount": 199239150,
           "netVolume": 2452.0,
-          "tradeValue": 2574342000,
-          "ratio": 7.74,
+          "tradeValue": 2577582000,
+          "ratio": 7.73,
           "amountEstimated": false
         },
         {
@@ -430,20 +430,8 @@
           "change": 1.3647642679900744,
           "netAmount": 1612417550,
           "netVolume": 19693.0,
-          "tradeValue": 20867650600,
-          "ratio": 7.73,
-          "amountEstimated": false
-        },
-        {
-          "code": "402340",
-          "name": "SK스퀘어",
-          "market": "KOSPI",
-          "price": 714000.0,
-          "change": 2.881844380403458,
-          "netAmount": 15313329500,
-          "netVolume": 21335.0,
-          "tradeValue": 201480804000,
-          "ratio": 7.6,
+          "tradeValue": 20923696800,
+          "ratio": 7.71,
           "amountEstimated": false
         },
         {
@@ -454,8 +442,20 @@
           "change": -0.3973509933774834,
           "netAmount": 175148200,
           "netVolume": 4642.0,
-          "tradeValue": 2304880000,
-          "ratio": 7.6,
+          "tradeValue": 2306384000,
+          "ratio": 7.59,
+          "amountEstimated": false
+        },
+        {
+          "code": "402340",
+          "name": "SK스퀘어",
+          "market": "KOSPI",
+          "price": 714000.0,
+          "change": 2.881844380403458,
+          "netAmount": 15313329500,
+          "netVolume": 21335.0,
+          "tradeValue": 202503966000,
+          "ratio": 7.56,
           "amountEstimated": false
         },
         {
@@ -466,8 +466,8 @@
           "change": 0.2569043031470777,
           "netAmount": 3160560250,
           "netVolume": 20226.0,
-          "tradeValue": 42795751600,
-          "ratio": 7.39,
+          "tradeValue": 43358336000,
+          "ratio": 7.29,
           "amountEstimated": false
         },
         {
@@ -478,8 +478,8 @@
           "change": 5.517241379310345,
           "netAmount": 16216102750,
           "netVolume": 53675.0,
-          "tradeValue": 221787270000,
-          "ratio": 7.31,
+          "tradeValue": 223229754000,
+          "ratio": 7.26,
           "amountEstimated": false
         },
         {
@@ -490,8 +490,8 @@
           "change": -2.091020910209102,
           "netAmount": 1951512050,
           "netVolume": 12262.0,
-          "tradeValue": 27040279200,
-          "ratio": 7.22,
+          "tradeValue": 27255995200,
+          "ratio": 7.16,
           "amountEstimated": false
         }
       ]
@@ -501,7 +501,7 @@
       "mode": "previous",
       "estimated": false,
       "date": "2026-12-24",
-      "asOf": "2026-12-25T02:32:59+09:00",
+      "asOf": "2026-12-25T12:30:45+09:00",
       "source": "KRX 투자자별 순매수상위 · 거래대금 대비 비율",
       "note": "사모·연기금 종목별 확정치는 장 마감 뒤 제공됩니다. 정렬은 순매수금액÷거래대금입니다.",
       "rows": [
@@ -513,8 +513,8 @@
           "change": 1.4071294559099436,
           "netAmount": 6482319950,
           "netVolume": 59668.0,
-          "tradeValue": 18719244600,
-          "ratio": 34.63,
+          "tradeValue": 18743350900,
+          "ratio": 34.58,
           "amountEstimated": false
         },
         {
@@ -525,8 +525,8 @@
           "change": -1.337448559670782,
           "netAmount": 1321923400,
           "netVolume": 27509.0,
-          "tradeValue": 4349017050,
-          "ratio": 30.4,
+          "tradeValue": 4393754400,
+          "ratio": 30.09,
           "amountEstimated": false
         },
         {
@@ -537,8 +537,8 @@
           "change": 1.8458197611292075,
           "netAmount": 2600990500,
           "netVolume": 5535.0,
-          "tradeValue": 9926854000,
-          "ratio": 26.2,
+          "tradeValue": 9941393000,
+          "ratio": 26.16,
           "amountEstimated": false
         },
         {
@@ -549,8 +549,8 @@
           "change": -0.9846827133479212,
           "netAmount": 7133941500,
           "netVolume": 78140.0,
-          "tradeValue": 28636553000,
-          "ratio": 24.91,
+          "tradeValue": 28833752500,
+          "ratio": 24.74,
           "amountEstimated": false
         },
         {
@@ -561,8 +561,8 @@
           "change": 1.2987012987012987,
           "netAmount": 899436150,
           "netVolume": 32610.0,
-          "tradeValue": 3836878500,
-          "ratio": 23.44,
+          "tradeValue": 3845232300,
+          "ratio": 23.39,
           "amountEstimated": false
         },
         {
@@ -573,8 +573,8 @@
           "change": 1.4558689717925388,
           "netAmount": 20644724400,
           "netVolume": 182396.0,
-          "tradeValue": 94259535500,
-          "ratio": 21.9,
+          "tradeValue": 94433029500,
+          "ratio": 21.86,
           "amountEstimated": false
         },
         {
@@ -585,8 +585,8 @@
           "change": -1.0054844606946984,
           "netAmount": 3532474050,
           "netVolume": 32200.0,
-          "tradeValue": 17113241100,
-          "ratio": 20.64,
+          "tradeValue": 17175513600,
+          "ratio": 20.57,
           "amountEstimated": false
         },
         {
@@ -597,8 +597,8 @@
           "change": 6.578947368421052,
           "netAmount": 2915031950,
           "netVolume": 71360.0,
-          "tradeValue": 14362515000,
-          "ratio": 20.3,
+          "tradeValue": 14429502000,
+          "ratio": 20.2,
           "amountEstimated": false
         },
         {
@@ -609,8 +609,8 @@
           "change": 2.4822695035460995,
           "netAmount": 1546921600,
           "netVolume": 26490.0,
-          "tradeValue": 7907502400,
-          "ratio": 19.56,
+          "tradeValue": 7940968600,
+          "ratio": 19.48,
           "amountEstimated": false
         },
         {
@@ -621,8 +621,8 @@
           "change": 4.048582995951417,
           "netAmount": 2499878450,
           "netVolume": 32381.0,
-          "tradeValue": 12863055600,
-          "ratio": 19.43,
+          "tradeValue": 13219488900,
+          "ratio": 18.91,
           "amountEstimated": false
         },
         {
@@ -633,8 +633,8 @@
           "change": -0.5820721769499418,
           "netAmount": 923224775,
           "netVolume": 21438.0,
-          "tradeValue": 4922413300,
-          "ratio": 18.76,
+          "tradeValue": 4937443700,
+          "ratio": 18.7,
           "amountEstimated": false
         },
         {
@@ -645,8 +645,8 @@
           "change": -0.5605381165919282,
           "netAmount": 2175442500,
           "netVolume": 24368.0,
-          "tradeValue": 11624755900,
-          "ratio": 18.71,
+          "tradeValue": 11673097400,
+          "ratio": 18.64,
           "amountEstimated": false
         },
         {
@@ -657,8 +657,8 @@
           "change": 3.314121037463977,
           "netAmount": 1303398200,
           "netVolume": 17920.0,
-          "tradeValue": 7055423400,
-          "ratio": 18.47,
+          "tradeValue": 7062091500,
+          "ratio": 18.46,
           "amountEstimated": false
         },
         {
@@ -669,20 +669,8 @@
           "change": 1.8036072144288577,
           "netAmount": 7171351750,
           "netVolume": 28010.0,
-          "tradeValue": 39316406000,
-          "ratio": 18.24,
-          "amountEstimated": false
-        },
-        {
-          "code": "030520",
-          "name": "한컴",
-          "market": "KOSDAQ",
-          "price": 20850.0,
-          "change": 1.2135922330097086,
-          "netAmount": 799945975,
-          "netVolume": 38176.0,
-          "tradeValue": 4540984050,
-          "ratio": 17.62,
+          "tradeValue": 39524686000,
+          "ratio": 18.14,
           "amountEstimated": false
         },
         {
@@ -693,8 +681,8 @@
           "change": -1.6740088105726871,
           "netAmount": 808862000,
           "netVolume": 7262.0,
-          "tradeValue": 4613432400,
-          "ratio": 17.53,
+          "tradeValue": 4628610000,
+          "ratio": 17.48,
           "amountEstimated": false
         },
         {
@@ -705,8 +693,20 @@
           "change": 0.39603960396039606,
           "netAmount": 1602436000,
           "netVolume": 30472.0,
-          "tradeValue": 9170920200,
-          "ratio": 17.47,
+          "tradeValue": 9246868800,
+          "ratio": 17.33,
+          "amountEstimated": false
+        },
+        {
+          "code": "030520",
+          "name": "한컴",
+          "market": "KOSDAQ",
+          "price": 20850.0,
+          "change": 1.2135922330097086,
+          "netAmount": 799945975,
+          "netVolume": 38176.0,
+          "tradeValue": 4630680750,
+          "ratio": 17.27,
           "amountEstimated": false
         },
         {
@@ -717,8 +717,8 @@
           "change": 0.7326007326007326,
           "netAmount": 697836950,
           "netVolume": 12527.0,
-          "tradeValue": 4043710000,
-          "ratio": 17.26,
+          "tradeValue": 4078415000,
+          "ratio": 17.11,
           "amountEstimated": false
         },
         {
@@ -729,8 +729,8 @@
           "change": 5.519287833827893,
           "netAmount": 27644391900,
           "netVolume": 155627.0,
-          "tradeValue": 179507769000,
-          "ratio": 15.4,
+          "tradeValue": 180377922200,
+          "ratio": 15.33,
           "amountEstimated": false
         },
         {
@@ -741,8 +741,8 @@
           "change": -0.12135922330097086,
           "netAmount": 5195750000,
           "netVolume": 12555.0,
-          "tradeValue": 33957803000,
-          "ratio": 15.3,
+          "tradeValue": 34114996000,
+          "ratio": 15.23,
           "amountEstimated": false
         },
         {
@@ -753,8 +753,8 @@
           "change": 0.7849293563579277,
           "netAmount": 10525364500,
           "netVolume": 32689.0,
-          "tradeValue": 70035780000,
-          "ratio": 15.03,
+          "tradeValue": 70207515000,
+          "ratio": 14.99,
           "amountEstimated": false
         },
         {
@@ -765,8 +765,8 @@
           "change": -0.38910505836575876,
           "netAmount": 820223800,
           "netVolume": 15861.0,
-          "tradeValue": 5542041600,
-          "ratio": 14.8,
+          "tradeValue": 5563033600,
+          "ratio": 14.74,
           "amountEstimated": false
         },
         {
@@ -777,8 +777,8 @@
           "change": 3.59955005624297,
           "netAmount": 24714775000,
           "netVolume": 53563.0,
-          "tradeValue": 168925215000,
-          "ratio": 14.63,
+          "tradeValue": 169644976500,
+          "ratio": 14.57,
           "amountEstimated": false
         },
         {
@@ -789,8 +789,8 @@
           "change": -1.0273972602739725,
           "netAmount": 438249950,
           "netVolume": 5000.0,
-          "tradeValue": 3146603100,
-          "ratio": 13.93,
+          "tradeValue": 3172006200,
+          "ratio": 13.82,
           "amountEstimated": false
         },
         {
@@ -801,8 +801,8 @@
           "change": 4.0,
           "netAmount": 982027000,
           "netVolume": 37569.0,
-          "tradeValue": 7093424000,
-          "ratio": 13.84,
+          "tradeValue": 7233512000,
+          "ratio": 13.58,
           "amountEstimated": false
         },
         {
@@ -813,20 +813,8 @@
           "change": 5.529411764705882,
           "netAmount": 5412973850,
           "netVolume": 60410.0,
-          "tradeValue": 41213651700,
-          "ratio": 13.13,
-          "amountEstimated": false
-        },
-        {
-          "code": "281820",
-          "name": "케이씨텍",
-          "market": "KOSPI",
-          "price": 115000.0,
-          "change": 0.7005253940455342,
-          "netAmount": 1827773850,
-          "netVolume": 16073.0,
-          "tradeValue": 13938920000,
-          "ratio": 13.11,
+          "tradeValue": 41473602300,
+          "ratio": 13.05,
           "amountEstimated": false
         },
         {
@@ -837,8 +825,20 @@
           "change": 1.0548523206751055,
           "netAmount": 405881000,
           "netVolume": 8337.0,
-          "tradeValue": 3116469800,
-          "ratio": 13.02,
+          "tradeValue": 3124517000,
+          "ratio": 12.99,
+          "amountEstimated": false
+        },
+        {
+          "code": "281820",
+          "name": "케이씨텍",
+          "market": "KOSPI",
+          "price": 115000.0,
+          "change": 0.7005253940455342,
+          "netAmount": 1827773850,
+          "netVolume": 16073.0,
+          "tradeValue": 14171795000,
+          "ratio": 12.9,
           "amountEstimated": false
         },
         {
@@ -849,8 +849,8 @@
           "change": -0.74487895716946,
           "netAmount": 393312350,
           "netVolume": 14709.0,
-          "tradeValue": 3216601700,
-          "ratio": 12.23,
+          "tradeValue": 3240773250,
+          "ratio": 12.14,
           "amountEstimated": false
         },
         {
@@ -861,8 +861,8 @@
           "change": 7.423580786026202,
           "netAmount": 9798839500,
           "netVolume": 26905.0,
-          "tradeValue": 85381434000,
-          "ratio": 11.48,
+          "tradeValue": 86282901000,
+          "ratio": 11.36,
           "amountEstimated": false
         },
         {
@@ -873,8 +873,8 @@
           "change": 10.70110701107011,
           "netAmount": 2729457375,
           "netVolume": 93000.0,
-          "tradeValue": 24083190000,
-          "ratio": 11.33,
+          "tradeValue": 24273450000,
+          "ratio": 11.24,
           "amountEstimated": false
         },
         {
@@ -885,8 +885,8 @@
           "change": 1.8844221105527637,
           "netAmount": 1792976985,
           "netVolume": 431509.0,
-          "tradeValue": 15934171160,
-          "ratio": 11.25,
+          "tradeValue": 15978463925,
+          "ratio": 11.22,
           "amountEstimated": false
         },
         {
@@ -897,8 +897,8 @@
           "change": 0.0,
           "netAmount": 250581250,
           "netVolume": 9554.0,
-          "tradeValue": 2258568000,
-          "ratio": 11.09,
+          "tradeValue": 2267928000,
+          "ratio": 11.05,
           "amountEstimated": false
         },
         {
@@ -909,7 +909,7 @@
           "change": -0.4434589800443459,
           "netAmount": 252838300,
           "netVolume": 5577.0,
-          "tradeValue": 2326313900,
+          "tradeValue": 2326628200,
           "ratio": 10.87,
           "amountEstimated": false
         },
@@ -921,8 +921,8 @@
           "change": 0.0,
           "netAmount": 282978150,
           "netVolume": 7116.0,
-          "tradeValue": 2687738900,
-          "ratio": 10.53,
+          "tradeValue": 2709530950,
+          "ratio": 10.44,
           "amountEstimated": false
         },
         {
@@ -933,8 +933,8 @@
           "change": 3.3333333333333335,
           "netAmount": 3144250075,
           "netVolume": 118326.0,
-          "tradeValue": 30119789100,
-          "ratio": 10.44,
+          "tradeValue": 30327875050,
+          "ratio": 10.37,
           "amountEstimated": false
         },
         {
@@ -945,8 +945,8 @@
           "change": 5.342465753424658,
           "netAmount": 1481422250,
           "netVolume": 19429.0,
-          "tradeValue": 14222962600,
-          "ratio": 10.42,
+          "tradeValue": 14284251900,
+          "ratio": 10.37,
           "amountEstimated": false
         },
         {
@@ -957,7 +957,7 @@
           "change": -0.7936507936507936,
           "netAmount": 792483700,
           "netVolume": 4449.0,
-          "tradeValue": 8234800000,
+          "tradeValue": 8234975000,
           "ratio": 9.62,
           "amountEstimated": false
         },
@@ -969,19 +969,19 @@
           "change": 1.4925373134328357,
           "netAmount": 221399300,
           "netVolume": 30000.0,
-          "tradeValue": 2327117760,
-          "ratio": 9.51,
+          "tradeValue": 2337507480,
+          "ratio": 9.47,
           "amountEstimated": false
         },
         {
-          "code": "030200",
-          "name": "KT",
+          "code": "005387",
+          "name": "현대차2우B",
           "market": "KOSPI",
-          "price": 47650.0,
-          "change": 0.7399577167019027,
-          "netAmount": 1353562900,
-          "netVolume": 28124.0,
-          "tradeValue": 14498751400,
+          "price": 166500.0,
+          "change": 1.65,
+          "netAmount": 1122891500,
+          "netVolume": 6690.0,
+          "tradeValue": 12018000000,
           "ratio": 9.34,
           "amountEstimated": false
         }
@@ -1004,8 +1004,8 @@
           "change": 0.13,
           "netAmount": 5768948000,
           "netVolume": 152194.0,
-          "tradeValue": 12240943200,
-          "ratio": 47.13,
+          "tradeValue": 12252448800,
+          "ratio": 47.08,
           "amountEstimated": false
         },
         {
@@ -1016,8 +1016,8 @@
           "change": -4.93,
           "netAmount": 1699113000,
           "netVolume": 23829.0,
-          "tradeValue": 4103396000,
-          "ratio": 41.41,
+          "tradeValue": 4141630400,
+          "ratio": 41.03,
           "amountEstimated": false
         },
         {
@@ -1028,8 +1028,8 @@
           "change": 1.32,
           "netAmount": 2215057000,
           "netVolume": 12666.0,
-          "tradeValue": 5424927300,
-          "ratio": 40.83,
+          "tradeValue": 5431450400,
+          "ratio": 40.78,
           "amountEstimated": false
         },
         {
@@ -1040,8 +1040,8 @@
           "change": -2.28,
           "netAmount": 7259385000,
           "netVolume": 21020.0,
-          "tradeValue": 21312864000,
-          "ratio": 34.06,
+          "tradeValue": 21339696000,
+          "ratio": 34.02,
           "amountEstimated": false
         },
         {
@@ -1052,20 +1052,8 @@
           "change": -0.54,
           "netAmount": 2337488000,
           "netVolume": 25086.0,
-          "tradeValue": 7618847500,
-          "ratio": 30.68,
-          "amountEstimated": false
-        },
-        {
-          "code": "052400",
-          "name": "코나아이",
-          "market": "KOSDAQ",
-          "price": 30550.0,
-          "change": -2.4,
-          "netAmount": 2895780000,
-          "netVolume": 93009.0,
-          "tradeValue": 9703868000,
-          "ratio": 29.84,
+          "tradeValue": 7728710000,
+          "ratio": 30.24,
           "amountEstimated": false
         },
         {
@@ -1076,8 +1064,20 @@
           "change": -1.66,
           "netAmount": 2967578000,
           "netVolume": 99844.0,
-          "tradeValue": 10070200800,
-          "ratio": 29.47,
+          "tradeValue": 10162419300,
+          "ratio": 29.2,
+          "amountEstimated": false
+        },
+        {
+          "code": "052400",
+          "name": "코나아이",
+          "market": "KOSDAQ",
+          "price": 30550.0,
+          "change": -2.4,
+          "netAmount": 2895780000,
+          "netVolume": 93009.0,
+          "tradeValue": 10055315000,
+          "ratio": 28.8,
           "amountEstimated": false
         },
         {
@@ -1088,8 +1088,8 @@
           "change": 3.1,
           "netAmount": 2240244000,
           "netVolume": 37459.0,
-          "tradeValue": 7735785500,
-          "ratio": 28.96,
+          "tradeValue": 7785442600,
+          "ratio": 28.77,
           "amountEstimated": false
         },
         {
@@ -1100,8 +1100,8 @@
           "change": 4.98,
           "netAmount": 1686198000,
           "netVolume": 22785.0,
-          "tradeValue": 5863277700,
-          "ratio": 28.76,
+          "tradeValue": 5874781500,
+          "ratio": 28.7,
           "amountEstimated": false
         },
         {
@@ -1112,8 +1112,8 @@
           "change": -3.3,
           "netAmount": 12001233000,
           "netVolume": 58806.0,
-          "tradeValue": 42141850000,
-          "ratio": 28.48,
+          "tradeValue": 42286170000,
+          "ratio": 28.38,
           "amountEstimated": false
         },
         {
@@ -1124,8 +1124,8 @@
           "change": -1.34,
           "netAmount": 2298606000,
           "netVolume": 23971.0,
-          "tradeValue": 8086020000,
-          "ratio": 28.43,
+          "tradeValue": 8103120000,
+          "ratio": 28.37,
           "amountEstimated": false
         },
         {
@@ -1136,8 +1136,8 @@
           "change": 7.87,
           "netAmount": 5134209000,
           "netVolume": 388224.0,
-          "tradeValue": 18469190300,
-          "ratio": 27.8,
+          "tradeValue": 18702964750,
+          "ratio": 27.45,
           "amountEstimated": false
         },
         {
@@ -1148,8 +1148,8 @@
           "change": 1.3,
           "netAmount": 17599599000,
           "netVolume": 74902.0,
-          "tradeValue": 63962770000,
-          "ratio": 27.52,
+          "tradeValue": 64246650000,
+          "ratio": 27.39,
           "amountEstimated": false
         },
         {
@@ -1160,8 +1160,8 @@
           "change": -0.38,
           "netAmount": 6452679000,
           "netVolume": 60793.0,
-          "tradeValue": 24217174800,
-          "ratio": 26.65,
+          "tradeValue": 24286784600,
+          "ratio": 26.57,
           "amountEstimated": false
         },
         {
@@ -1172,8 +1172,8 @@
           "change": 4.38,
           "netAmount": 2042378000,
           "netVolume": 26555.0,
-          "tradeValue": 7839137600,
-          "ratio": 26.05,
+          "tradeValue": 7849956800,
+          "ratio": 26.02,
           "amountEstimated": false
         },
         {
@@ -1184,8 +1184,8 @@
           "change": -6.59,
           "netAmount": 3941725000,
           "netVolume": 159772.0,
-          "tradeValue": 15329659400,
-          "ratio": 25.71,
+          "tradeValue": 15468494800,
+          "ratio": 25.48,
           "amountEstimated": false
         },
         {
@@ -1196,20 +1196,8 @@
           "change": 0.07,
           "netAmount": 1493669000,
           "netVolume": 99264.0,
-          "tradeValue": 5938519440,
-          "ratio": 25.15,
-          "amountEstimated": false
-        },
-        {
-          "code": "486990",
-          "name": "노타",
-          "market": "KOSDAQ",
-          "price": 18700.0,
-          "change": 7.66,
-          "netAmount": 2068267000,
-          "netVolume": 114582.0,
-          "tradeValue": 8423369860,
-          "ratio": 24.55,
+          "tradeValue": 5946094620,
+          "ratio": 25.12,
           "amountEstimated": false
         },
         {
@@ -1220,8 +1208,8 @@
           "change": -2.26,
           "netAmount": 1550800000,
           "netVolume": 31033.0,
-          "tradeValue": 6330463700,
-          "ratio": 24.5,
+          "tradeValue": 6347579400,
+          "ratio": 24.43,
           "amountEstimated": false
         },
         {
@@ -1232,8 +1220,20 @@
           "change": -2.48,
           "netAmount": 3981387000,
           "netVolume": 30577.0,
-          "tradeValue": 16402046400,
-          "ratio": 24.27,
+          "tradeValue": 16432632000,
+          "ratio": 24.23,
+          "amountEstimated": false
+        },
+        {
+          "code": "486990",
+          "name": "노타",
+          "market": "KOSDAQ",
+          "price": 18700.0,
+          "change": 7.66,
+          "netAmount": 2068267000,
+          "netVolume": 114582.0,
+          "tradeValue": 8592906960,
+          "ratio": 24.07,
           "amountEstimated": false
         },
         {
@@ -1244,8 +1244,8 @@
           "change": -0.68,
           "netAmount": 3120795000,
           "netVolume": 10620.0,
-          "tradeValue": 13001268000,
-          "ratio": 24.0,
+          "tradeValue": 13049484000,
+          "ratio": 23.92,
           "amountEstimated": false
         },
         {
@@ -1256,8 +1256,8 @@
           "change": -0.45,
           "netAmount": 3713174000,
           "netVolume": 20715.0,
-          "tradeValue": 15897148800,
-          "ratio": 23.36,
+          "tradeValue": 15954078400,
+          "ratio": 23.27,
           "amountEstimated": false
         },
         {
@@ -1268,20 +1268,8 @@
           "change": -6.53,
           "netAmount": 3758957000,
           "netVolume": 75170.0,
-          "tradeValue": 16215198950,
-          "ratio": 23.18,
-          "amountEstimated": false
-        },
-        {
-          "code": "058610",
-          "name": "에스피지",
-          "market": "KOSDAQ",
-          "price": 104700.0,
-          "change": 0.87,
-          "netAmount": 5117251000,
-          "netVolume": 48904.0,
-          "tradeValue": 22256003600,
-          "ratio": 22.99,
+          "tradeValue": 16355488600,
+          "ratio": 22.98,
           "amountEstimated": false
         },
         {
@@ -1292,8 +1280,8 @@
           "change": -1.16,
           "netAmount": 2489054000,
           "netVolume": 29251.0,
-          "tradeValue": 10836918400,
-          "ratio": 22.97,
+          "tradeValue": 10906092400,
+          "ratio": 22.82,
           "amountEstimated": false
         },
         {
@@ -1304,8 +1292,20 @@
           "change": -1.04,
           "netAmount": 31954491000,
           "netVolume": 74369.0,
-          "tradeValue": 139890397500,
-          "ratio": 22.84,
+          "tradeValue": 141344325000,
+          "ratio": 22.61,
+          "amountEstimated": false
+        },
+        {
+          "code": "058610",
+          "name": "에스피지",
+          "market": "KOSDAQ",
+          "price": 104700.0,
+          "change": 0.87,
+          "netAmount": 5117251000,
+          "netVolume": 48904.0,
+          "tradeValue": 22649483500,
+          "ratio": 22.59,
           "amountEstimated": false
         },
         {
@@ -1316,8 +1316,8 @@
           "change": -0.63,
           "netAmount": 2759050000,
           "netVolume": 86527.0,
-          "tradeValue": 12436590800,
-          "ratio": 22.18,
+          "tradeValue": 12489868400,
+          "ratio": 22.09,
           "amountEstimated": false
         },
         {
@@ -1328,8 +1328,8 @@
           "change": 0.8,
           "netAmount": 1475497000,
           "netVolume": 78216.0,
-          "tradeValue": 6827633600,
-          "ratio": 21.61,
+          "tradeValue": 6914846800,
+          "ratio": 21.34,
           "amountEstimated": false
         },
         {
@@ -1340,8 +1340,8 @@
           "change": 0.32,
           "netAmount": 1510104000,
           "netVolume": 95640.0,
-          "tradeValue": 7172863040,
-          "ratio": 21.05,
+          "tradeValue": 7264936000,
+          "ratio": 20.79,
           "amountEstimated": false
         },
         {
@@ -1352,8 +1352,8 @@
           "change": -1.12,
           "netAmount": 3075085000,
           "netVolume": 6919.0,
-          "tradeValue": 15257730500,
-          "ratio": 20.15,
+          "tradeValue": 15379249500,
+          "ratio": 20.0,
           "amountEstimated": false
         },
         {
@@ -1364,20 +1364,8 @@
           "change": 1.3,
           "netAmount": 1567232000,
           "netVolume": 181780.0,
-          "tradeValue": 7901078000,
-          "ratio": 19.84,
-          "amountEstimated": false
-        },
-        {
-          "code": "443670",
-          "name": "에스피소프트",
-          "market": "KOSDAQ",
-          "price": 6390.0,
-          "change": -5.19,
-          "netAmount": 2601928000,
-          "netVolume": 401083.0,
-          "tradeValue": 13177905630,
-          "ratio": 19.74,
+          "tradeValue": 8016060000,
+          "ratio": 19.55,
           "amountEstimated": false
         },
         {
@@ -1388,8 +1376,20 @@
           "change": 3.4,
           "netAmount": 12979694000,
           "netVolume": 169019.0,
-          "tradeValue": 66895124000,
-          "ratio": 19.4,
+          "tradeValue": 67418384000,
+          "ratio": 19.25,
+          "amountEstimated": false
+        },
+        {
+          "code": "443670",
+          "name": "에스피소프트",
+          "market": "KOSDAQ",
+          "price": 6390.0,
+          "change": -5.19,
+          "netAmount": 2601928000,
+          "netVolume": 401083.0,
+          "tradeValue": 13527273250,
+          "ratio": 19.23,
           "amountEstimated": false
         },
         {
@@ -1400,20 +1400,8 @@
           "change": -2.38,
           "netAmount": 3355072000,
           "netVolume": 63164.0,
-          "tradeValue": 17863388400,
-          "ratio": 18.78,
-          "amountEstimated": false
-        },
-        {
-          "code": "028670",
-          "name": "팬오션",
-          "market": "KOSPI",
-          "price": 5350.0,
-          "change": -0.19,
-          "netAmount": 1320556000,
-          "netVolume": 246414.0,
-          "tradeValue": 7231016820,
-          "ratio": 18.26,
+          "tradeValue": 18118642100,
+          "ratio": 18.52,
           "amountEstimated": false
         },
         {
@@ -1424,8 +1412,20 @@
           "change": -0.3,
           "netAmount": 1361905000,
           "netVolume": 20529.0,
-          "tradeValue": 7476042200,
-          "ratio": 18.22,
+          "tradeValue": 7502350000,
+          "ratio": 18.15,
+          "amountEstimated": false
+        },
+        {
+          "code": "028670",
+          "name": "팬오션",
+          "market": "KOSPI",
+          "price": 5350.0,
+          "change": -0.19,
+          "netAmount": 1320556000,
+          "netVolume": 246414.0,
+          "tradeValue": 7289799540,
+          "ratio": 18.12,
           "amountEstimated": false
         },
         {
@@ -1436,20 +1436,8 @@
           "change": 2.59,
           "netAmount": 34615006000,
           "netVolume": 48676.0,
-          "tradeValue": 201480804000,
-          "ratio": 17.18,
-          "amountEstimated": false
-        },
-        {
-          "code": "000990",
-          "name": "DB하이텍",
-          "market": "KOSPI",
-          "price": 75800.0,
-          "change": -0.13,
-          "netAmount": 1556217000,
-          "netVolume": 20401.0,
-          "tradeValue": 9201022700,
-          "ratio": 16.91,
+          "tradeValue": 202503966000,
+          "ratio": 17.09,
           "amountEstimated": false
         },
         {
@@ -1460,20 +1448,32 @@
           "change": 0.96,
           "netAmount": 1478488000,
           "netVolume": 28329.0,
-          "tradeValue": 8763851900,
-          "ratio": 16.87,
+          "tradeValue": 8781980700,
+          "ratio": 16.84,
           "amountEstimated": false
         },
         {
-          "code": "064400",
-          "name": "LG씨엔에스",
+          "code": "000990",
+          "name": "DB하이텍",
           "market": "KOSPI",
-          "price": 104700.0,
-          "change": 6.95,
-          "netAmount": 47383892000,
-          "netVolume": 461736.0,
-          "tradeValue": 280969219200,
-          "ratio": 16.86,
+          "price": 75800.0,
+          "change": -0.13,
+          "netAmount": 1556217000,
+          "netVolume": 20401.0,
+          "tradeValue": 9290288000,
+          "ratio": 16.75,
+          "amountEstimated": false
+        },
+        {
+          "code": "011200",
+          "name": "HMM",
+          "market": "KOSPI",
+          "price": 23850.0,
+          "change": -0.83,
+          "netAmount": 1802278000,
+          "netVolume": 75423.0,
+          "tradeValue": 10811858100,
+          "ratio": 16.67,
           "amountEstimated": false
         }
       ]
