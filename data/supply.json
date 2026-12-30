@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:57:18+09:00",
+  "updatedAt": "2026-12-31T03:41:28+09:00",
   "quoteCount": 2641,
   "quoteError": "",
   "minTradeValue": 2000000000,
@@ -494,7 +494,9 @@
           "ratio": 6.98,
           "amountEstimated": false
         }
-      ]
+      ],
+      "stale": true,
+      "error": "20261231: HTTP Error 403: Forbidden"
     },
     "pension": {
       "ok": true,
@@ -985,7 +987,9 @@
           "ratio": 14.77,
           "amountEstimated": false
         }
-      ]
+      ],
+      "stale": true,
+      "error": "20261231: HTTP Error 403: Forbidden"
     },
     "foreign": {
       "ok": true,
